@@ -1,1 +1,434 @@
-
+{
+  "metadata": {
+    "name": "VĂN HỌC AI - Ngữ văn 11, Tập 1",
+    "series": "Kết nối tri thức với cuộc sống",
+    "grade": 11,
+    "subject": "Ngữ văn",
+    "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+    "scope": "Bài 1 đến Bài 5 và Ôn tập học kì I",
+    "source": "SGK Ngữ văn 11, Tập một, bản PDF tra cứu trực tuyến",
+    "source_url": "https://giaokhoaonline.com/wp-content/uploads/2024/09/2.-SGK-ngu-van-11-tap-1-Ket-noi-tri-thuc.pdf",
+    "editorial_note": "Dữ liệu tóm lược và hướng dẫn học tập, không thay thế văn bản SGK. Không tự tạo trích dẫn nguyên văn hoặc đáp án bài tập khi chưa có căn cứ."
+  },
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Câu chuyện và điểm nhìn trong truyện kể",
+      "page": 9,
+      "learning_outcomes": [
+        "Nhận biết và phân tích không gian, thời gian, câu chuyện, nhân vật và người kể chuyện.",
+        "Phân tích điểm nhìn bên trong/bên ngoài, điểm nhìn người kể chuyện/nhân vật và sự thay đổi điểm nhìn.",
+        "Nhận ra sự kết nối giữa lời người kể chuyện và lời nhân vật.",
+        "Viết nghị luận về truyện, tập trung vào cách kể; thuyết trình về nghệ thuật kể chuyện."
+      ],
+      "core_knowledge": {
+        "truyen_ngan_hien_dai": "Thể loại tự sự dung lượng nhỏ, thường tập trung vào một hoặc vài tình huống trong không gian và thời gian giới hạn; chi tiết được chọn lọc, cô đọng và có sức gợi.",
+        "cau_chuyen_va_truyen_ke": "Câu chuyện là chuỗi nhân vật, bối cảnh, sự kiện theo trật tự thời gian; truyện kể là cách tổ chức và trình bày câu chuyện qua người kể chuyện, điểm nhìn và lời văn.",
+        "diem_nhin": "Vị trí quan sát, trần thuật và đánh giá. Có thể xét theo chủ thể (người kể/nhân vật), phạm vi (bên trong/bên ngoài), không gian, thời gian và tâm lí.",
+        "loi_ke_va_loi_nhan_vat": "Lời người kể chuyện thực hiện miêu tả, trần thuật, đánh giá; lời nhân vật thể hiện ý thức, quan điểm và giọng điệu nhân vật. Có thể giao thoa thành lời nửa trực tiếp hoặc độc thoại nội tâm."
+      },
+      "texts": [
+        {
+          "title": "Vợ nhặt",
+          "author": "Kim Lân",
+          "type": "Truyện ngắn hiện đại (trích)",
+          "context": "Bối cảnh nạn đói năm 1945.",
+          "summary": "Tràng, một người lao động nghèo, bất ngờ có vợ sau một lần gặp gỡ và vài câu nói đùa cùng bữa ăn. Việc đưa người vợ nhặt về nhà khiến xóm ngụ cư và bà cụ Tứ vừa ngạc nhiên vừa lo lắng. Trong cảnh đói khát, gia đình vẫn cố gắng đón nhận nhau, vun đắp hi vọng về một cuộc sống khác.",
+          "characters": {
+            "Trang": "Người lao động nghèo, có vẻ ngoài thô kệch nhưng giàu tình thương; việc có vợ làm anh ý thức hơn về trách nhiệm và mái ấm.",
+            "vo_nhat": "Người phụ nữ không tên, bị cái đói đẩy vào tình cảnh éo le; từ chỗ chao chát, liều lĩnh dần trở nên ý tứ, vun vén khi bước vào gia đình mới.",
+            "ba_cu_tu": "Người mẹ nghèo, ngạc nhiên, tủi phận nhưng bao dung; cố gieo vào các con niềm tin và hi vọng."
+          },
+          "key_details": [
+            "Tình huống Tràng nhặt được vợ giữa nạn đói.",
+            "Thái độ và lời nói của bà cụ Tứ khi hiểu chuyện.",
+            "Bữa cơm ngày đói với món cháo cám.",
+            "Hình ảnh đoàn người phá kho thóc Nhật và lá cờ đỏ trong suy nghĩ của Tràng."
+          ],
+          "themes": [
+            "Tình người và sự cưu mang trong hoàn cảnh khốn cùng.",
+            "Khát vọng mái ấm, hạnh phúc và niềm tin hướng về sự sống.",
+            "Giá trị nhân đạo khi phát hiện phẩm chất tốt đẹp của con người trong nạn đói."
+          ],
+          "narrative_focus": "Phân tích tình huống truyện độc đáo, cách kể tự nhiên, sự dịch chuyển điểm nhìn giữa người kể và nhân vật, giọng kể vừa xót xa vừa ấm áp."
+        },
+        {
+          "title": "Chí Phèo",
+          "author": "Nam Cao",
+          "type": "Truyện ngắn hiện đại (trích)",
+          "summary": "Chí Phèo từ một người nông dân hiền lành bị đẩy vào tù, rồi bị biến dạng cả nhân hình lẫn nhân tính. Khi gặp Thị Nở và nhận bát cháo hành, Chí lần đầu cảm nhận sự chăm sóc và khao khát trở lại làm người lương thiện. Bị Thị Nở từ chối dưới sức ép của bà cô, Chí rơi vào tuyệt vọng và đối diện Bá Kiến trong bi kịch không lối thoát.",
+          "characters": {
+            "Chi_Pheo": "Nạn nhân của áp bức và định kiến; vừa bị tha hóa vừa còn phần người, thể hiện qua khát vọng lương thiện.",
+            "Thi_No": "Người phụ nữ xấu xí, dở hơi nhưng có lòng thương; sự chăm sóc giản dị đánh thức phần người trong Chí.",
+            "Ba_Kien": "Đại diện cho cường hào làng xã, dùng thủ đoạn để thống trị và đẩy người nông dân vào tha hóa."
+          },
+          "key_details": [
+            "Tiếng chửi mở đầu tác phẩm: bi kịch bị tách khỏi cộng đồng.",
+            "Bát cháo hành: biểu tượng của tình thương và sự thức tỉnh nhân tính.",
+            "Cuộc gặp gỡ và lời từ chối của Thị Nở: bước ngoặt dẫn đến tuyệt vọng.",
+            "Câu hỏi về quyền làm người và khát vọng lương thiện."
+          ],
+          "themes": [
+            "Tố cáo xã hội thực dân phong kiến đã đẩy người nông dân vào con đường tha hóa.",
+            "Khẳng định bản chất lương thiện và khát vọng được công nhận của con người.",
+            "Bi kịch bị cự tuyệt quyền làm người."
+          ],
+          "narrative_focus": "Chú ý kết cấu đảo trật tự thời gian, mở đầu bằng tiếng chửi, điểm nhìn linh hoạt, giọng trần thuật biến hóa và ngôn ngữ gần khẩu ngữ."
+        },
+        {
+          "title": "Cái ơi!",
+          "author": "Nguyễn Ngọc Tư",
+          "type": "Truyện ngắn (thực hành đọc)",
+          "summary": "Câu chuyện xoay quanh ông Năm Nhỏ mòn mỏi tìm con gái tên Cái. Trong một tình huống liên quan đến vụ trộm trâu, ông cố nhờ truyền hình gửi lời gọi con trở về. Lời gọi tha thiết của người cha khiến nhiều người xúc động, làm nổi bật nỗi đau chia lìa và tình phụ tử.",
+          "themes": [
+            "Tình phụ tử và nỗi đau mất mát",
+            "Sự cảm thông, lòng nhân hậu của cộng đồng"
+          ],
+          "reading_focus": "Chú ý giọng kể Nam Bộ, chi tiết lời gọi 'Cái ơi', sự tương phản giữa chuyện mất trâu và nỗi đau mất con."
+        }
+      ],
+      "vietnamese": {
+        "topic": "Đặc điểm cơ bản của ngôn ngữ nói và ngôn ngữ viết",
+        "spoken_language": [
+          "Âm thanh và ngữ điệu là phương tiện chủ yếu",
+          "Thường có tình huống giao tiếp trực tiếp",
+          "Có thể dùng từ ngữ khẩu ngữ, câu tỉnh lược, yếu tố phi ngôn ngữ"
+        ],
+        "written_language": [
+          "Được thể hiện bằng chữ viết",
+          "Có điều kiện lựa chọn, chỉnh sửa",
+          "Thường có cấu trúc chặt chẽ, từ ngữ chính xác và phù hợp phong cách"
+        ],
+        "note": "Không đồng nhất ngôn ngữ nói với lời nói suồng sã hoặc ngôn ngữ viết với văn phong trang trọng; cần xét hoàn cảnh và mục đích giao tiếp."
+      },
+      "writing_speaking": [
+        "Viết bài nghị luận về một tác phẩm truyện, tập trung phân tích đặc điểm riêng trong cách kể của tác giả.",
+        "Thuyết trình về nghệ thuật kể chuyện: giới thiệu tác phẩm, nêu vấn đề, phân tích người kể chuyện/điểm nhìn/kết cấu/chi tiết, đánh giá hiệu quả."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Cấu tứ và hình ảnh trong thơ trữ tình",
+      "page": 54,
+      "learning_outcomes": [
+        "Phân tích ngôn từ, cấu tứ, hình thức và hình ảnh tượng trưng trong thơ.",
+        "Đánh giá cảm xúc, cảm hứng chủ đạo, giá trị văn hóa và triết lí nhân sinh.",
+        "Nhận biết tính đa nghĩa của ngôn từ và hiện tượng phá vỡ quy tắc ngôn ngữ thông thường.",
+        "Viết nghị luận về thơ, chú ý cấu tứ và hình ảnh; giới thiệu một tác phẩm nghệ thuật."
+      ],
+      "core_knowledge": {
+        "cau_tu": "Cách hình dung và tổ chức hướng phát triển của hình tượng, cảm xúc và ý tưởng trong bài thơ; các yếu tố được liên kết quanh một ý tưởng hoặc hình ảnh trung tâm.",
+        "tu_tho": "Ý tưởng – hình tượng trung tâm được triển khai bằng một tổ chức nghệ thuật cụ thể, tạo nên sức sống và tính chỉnh thể của bài thơ.",
+        "hinh_anh_tuong_trung": "Hình ảnh cụ thể gợi ra ý nghĩa sâu xa, khái quát hơn chính sự vật được miêu tả; cần giải thích dựa trên ngữ cảnh toàn bài.",
+        "ngon_ngu_tho": "Cô đọng, giàu nhạc tính, hình ảnh, liên tưởng và tính đa nghĩa."
+      },
+      "texts": [
+        {
+          "title": "Nhớ đồng",
+          "author": "Tố Hữu",
+          "type": "Thơ trữ tình",
+          "summary": "Từ hoàn cảnh bị giam giữ, nhân vật trữ tình hướng tâm tưởng về đồng quê và cuộc sống tự do bên ngoài. Nỗi nhớ mở rộng từ cảnh vật, con người đến những người lao động và khát vọng được trở lại với cuộc đời cách mạng.",
+          "themes": [
+            "Nỗi nhớ quê hương và cuộc sống tự do",
+            "Tình yêu con người lao động",
+            "Khát vọng sống và hoạt động cách mạng"
+          ],
+          "analysis_focus": "Theo dõi mạch cảm xúc từ nỗi nhớ không gian đồng quê đến nỗi nhớ con người và khát vọng tự do; chú ý điệp từ, nhịp điệu và hình ảnh đồng quê."
+        },
+        {
+          "title": "Tràng giang",
+          "author": "Huy Cận",
+          "type": "Thơ trữ tình",
+          "summary": "Bức tranh sông nước mênh mang, vắng lặng khơi dậy nỗi buồn cô đơn, cảm giác nhỏ bé và xa cách của con người. Từ cảnh thiên nhiên rộng lớn, bài thơ bộc lộ tình yêu quê hương đất nước kín đáo mà sâu sắc.",
+          "themes": [
+            "Nỗi buồn nhân thế và cô đơn trước vũ trụ",
+            "Khát vọng giao cảm",
+            "Tình yêu quê hương đất nước"
+          ],
+          "analysis_focus": "Phân tích cấu tứ vận động từ cảnh sông nước đến tâm trạng; các hình ảnh không gian rộng – vắng – chia lìa, âm hưởng cổ điển kết hợp cảm thức hiện đại."
+        },
+        {
+          "title": "Con đường mùa đông",
+          "author": "A-lếch-xan-đơ Xéc-ghê-ê-vích Pu-skin (Aleksandr Sergeyevich Pushkin)",
+          "type": "Thơ trữ tình",
+          "summary": "Con đường mùa đông với cảnh tuyết trắng, ánh trăng và cỗ xe tạo nên không gian lạnh lẽo, đơn điệu. Trong hành trình ấy, nỗi buồn, cô đơn của con người đan xen với âm thanh và kí ức, cùng niềm mong đợi một mái ấm và sự đồng hành.",
+          "themes": [
+            "Nỗi cô đơn và tâm trạng u buồn",
+            "Khát vọng hơi ấm, tình yêu và sự sẻ chia"
+          ],
+          "analysis_focus": "Chú ý sự tương phản giữa không gian mùa đông lạnh lẽo và khát vọng ấm áp; nhịp điệu, âm thanh và hình ảnh mang ý nghĩa biểu tượng."
+        },
+        {
+          "title": "Thời gian",
+          "author": "Văn Cao",
+          "type": "Thơ trữ tình (thực hành đọc)",
+          "summary": "Bài thơ suy ngẫm về sức tàn phá của thời gian đối với vật chất và kí ức, đồng thời khẳng định sức sống bền lâu của thơ ca, âm nhạc và vẻ đẹp con người.",
+          "themes": [
+            "Sự trôi chảy và tàn phai của thời gian",
+            "Sức sống của nghệ thuật và tình yêu"
+          ],
+          "analysis_focus": "Đọc các hình ảnh lá khô, tiếng sỏi trong giếng cạn, câu thơ và bài hát còn xanh, đôi mắt như giếng nước như một hệ thống biểu tượng."
+        }
+      ],
+      "vietnamese": {
+        "topic": "Một số hiện tượng phá vỡ những quy tắc ngôn ngữ thông thường: đặc điểm và tác dụng",
+        "forms": [
+          "Đảo trật tự từ/cú pháp",
+          "Tỉnh lược hoặc mở rộng cấu trúc",
+          "Kết hợp từ ngữ khác lạ, tạo liên tưởng mới",
+          "Sử dụng dấu câu hoặc ngắt dòng có dụng ý trong thơ"
+        ],
+        "effect": "Nhấn mạnh ý, tạo nhịp điệu, tăng sức gợi hình/gợi cảm, thể hiện cá tính sáng tạo và trạng thái cảm xúc; cần giải thích trong ngữ cảnh."
+      },
+      "writing_speaking": [
+        "Viết nghị luận về một bài thơ: xác định cấu tứ, hình ảnh trung tâm, mạch cảm xúc, từ ngữ và thủ pháp nghệ thuật.",
+        "Giới thiệu một tác phẩm nghệ thuật: cung cấp thông tin cơ bản, nêu điểm nổi bật, lí giải giá trị và trình bày cảm nhận cá nhân có căn cứ."
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cấu trúc của văn bản nghị luận",
+      "page": 75,
+      "learning_outcomes": [
+        "Phân tích luận đề, luận điểm, lí lẽ, bằng chứng và mối quan hệ giữa chúng.",
+        "Nhận biết mục đích, thái độ, tình cảm của người viết và vai trò yếu tố bổ trợ.",
+        "Liên hệ văn bản với bối cảnh tư tưởng, văn hóa, xã hội khi ra đời.",
+        "Viết và trình bày ý kiến nghị luận về một vấn đề xã hội."
+      ],
+      "core_knowledge": {
+        "cau_truc_nghi_luan": "Luận đề định hướng toàn văn bản; luận điểm làm rõ từng khía cạnh; lí lẽ giải thích và lập luận; bằng chứng cung cấp căn cứ xác thực. Các thành tố phải thống nhất và hỗ trợ nhau.",
+        "yeu_to_bo_tro": {
+          "thuyet_minh": "Cung cấp thông tin và giải thích khái niệm.",
+          "mieu_ta": "Tái hiện đối tượng sinh động, cụ thể.",
+          "tu_su": "Kể sự việc làm bằng chứng cho luận điểm.",
+          "bieu_cam": "Bộc lộ cảm xúc để tăng sức lôi cuốn."
+        }
+      },
+      "texts": [
+        {
+          "title": "Cầu hiền chiếu",
+          "author": "Ngô Thì Nhậm",
+          "type": "Chiếu (văn bản nghị luận chính luận)",
+          "summary": "Văn bản thể hiện chủ trương cầu tìm và trọng dụng người hiền tài để xây dựng đất nước. Tác giả lí giải vai trò của hiền tài, nhìn nhận thực trạng người tài chưa ra giúp đời và đưa ra lời kêu gọi chân thành, rộng mở.",
+          "themes": [
+            "Trọng dụng hiền tài",
+            "Trách nhiệm của người có tài năng với đất nước",
+            "Tầm nhìn và chính sách quy tụ nhân lực của người lãnh đạo"
+          ],
+          "argument_focus": "Phân tích cách triển khai từ cơ sở tư tưởng về người hiền đến thực trạng, thái độ của triều đình và lời kêu gọi; chú ý giọng điệu vừa khiêm nhường vừa tha thiết."
+        },
+        {
+          "title": "Tôi có một ước mơ",
+          "author": "Martin Luther King",
+          "type": "Diễn văn nghị luận (trích)",
+          "summary": "Diễn văn lên tiếng chống phân biệt chủng tộc, khẳng định khát vọng về một xã hội bình đẳng, nơi con người được đánh giá bằng phẩm chất chứ không phải màu da. Tác giả kết hợp lí lẽ, hình ảnh, điệp cấu trúc và cảm xúc để truyền cảm hứng đấu tranh bất bạo động.",
+          "themes": [
+            "Bình đẳng và tự do",
+            "Phẩm giá con người",
+            "Niềm tin vào một tương lai công bằng"
+          ],
+          "argument_focus": "Nhận diện luận đề, các luận điểm về lời hứa tự do chưa được thực hiện, thực trạng bất công và viễn cảnh bình đẳng; phân tích điệp ngữ và hình ảnh giàu sức truyền cảm."
+        },
+        {
+          "title": "Một thời đại trong thi ca",
+          "author": "Hoài Thanh",
+          "type": "Tiểu luận phê bình văn học (trích)",
+          "summary": "Tác giả khái quát diện mạo và tinh thần của phong trào Thơ mới, đặt cái tôi cá nhân trong tương quan với cái ta cộng đồng và chỉ ra nỗi buồn, sự bế tắc cũng như những cách giải tỏa của các nhà thơ.",
+          "themes": [
+            "Tinh thần Thơ mới",
+            "Sự thức tỉnh của cái tôi cá nhân",
+            "Nỗi buồn và khát vọng tìm điểm tựa tinh thần"
+          ],
+          "argument_focus": "Phân tích cách nêu vấn đề, khái quát, so sánh và dẫn chứng; chú ý sự kết hợp giữa lập luận khoa học và giọng văn giàu cảm xúc."
+        },
+        {
+          "title": "Tiếp xúc với tác phẩm",
+          "author": "Thái Bá Vân",
+          "type": "Văn bản nghị luận/phê bình nghệ thuật (thực hành đọc)",
+          "summary": "Văn bản nhấn mạnh vai trò chủ động của người thưởng thức: ý nghĩa và đời sống của tác phẩm nghệ thuật được khơi mở thêm qua quá trình người xem tiếp xúc, cảm nhận và diễn giải.",
+          "themes": [
+            "Quan hệ giữa tác phẩm và người thưởng thức",
+            "Tính đa nghĩa và sức sống của nghệ thuật"
+          ],
+          "analysis_focus": "Chú ý luận điểm về sự tham gia của người xem, các hình ảnh so sánh và cách lập luận kết hợp cảm xúc."
+        }
+      ],
+      "vietnamese": {
+        "topic": "Đặc điểm cơ bản của ngôn ngữ nói và ngôn ngữ viết (tiếp theo)",
+        "focus": "Nhận diện sự khác biệt về phương tiện, hoàn cảnh giao tiếp, từ ngữ, câu, phương tiện hỗ trợ và cách tổ chức thông tin; vận dụng phù hợp, kể cả khi lời nói được ghi lại bằng chữ viết hoặc văn bản có yếu tố khẩu ngữ."
+      },
+      "writing_speaking": [
+        "Nghị luận xã hội: nêu vấn đề và quan điểm rõ ràng; xây dựng hệ thống luận điểm; dùng lí lẽ, bằng chứng xác thực; xem xét ý kiến trái chiều; kết cấu chặt chẽ.",
+        "Trình bày ý kiến đánh giá/bình luận: giới thiệu vấn đề, phân tích các khía cạnh, đánh giá và phản hồi quan điểm khác, kết luận."
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Tự sự trong truyện thơ dân gian và trong thơ trữ tình",
+      "page": 101,
+      "learning_outcomes": [
+        "Phân tích cốt truyện, nhân vật, người kể chuyện và bút pháp miêu tả trong truyện thơ dân gian.",
+        "Nhận biết tác dụng của yếu tố tự sự trong thơ trữ tình.",
+        "Nhận biết và sửa lỗi về thành phần câu.",
+        "Viết nghị luận về lối sống tích cực và thảo luận vấn đề đời sống."
+      ],
+      "core_knowledge": {
+        "truyen_tho": "Tác phẩm tự sự có cốt truyện, nhân vật và lời kể nhưng được thể hiện bằng hình thức thơ; có thể kết hợp kể chuyện với bộc lộ cảm xúc.",
+        "truyen_tho_dan_gian": "Thường gắn với cộng đồng, lưu truyền bằng truyền miệng hoặc văn bản; phản ánh đời sống, tình cảm, ước mơ và khát vọng của nhiều lớp người.",
+        "tu_su_trong_tho_tru_tinh": "Kể lại một sự việc hoặc chuỗi sự việc để tạo tình huống, làm nền cho cảm xúc và giúp cảm xúc có điểm tựa cụ thể."
+      },
+      "texts": [
+        {
+          "title": "Lời tiễn dặn",
+          "author": "Khuyết danh (truyện thơ dân tộc Thái, trích Tiễn dặn người yêu)",
+          "type": "Truyện thơ dân gian",
+          "summary": "Đoạn trích diễn tả lời tiễn biệt đau đớn của chàng trai dành cho người yêu khi cô bị ép duyên. Qua lời dặn dò, chăm sóc và những mong ước gửi gắm, tác phẩm thể hiện tình yêu thủy chung cùng nỗi đau trước hủ tục và số phận bất công.",
+          "themes": [
+            "Tình yêu thủy chung, sâu nặng",
+            "Khát vọng tự do yêu đương",
+            "Sự cảm thông với thân phận người phụ nữ"
+          ],
+          "analysis_focus": "Kết hợp tự sự và trữ tình; diễn biến tâm trạng qua lời tiễn dặn; ngôn ngữ dân gian giàu hình ảnh và sắc thái cảm xúc."
+        },
+        {
+          "title": "Dương phụ hành",
+          "author": "Cao Bá Quát",
+          "type": "Thơ hành",
+          "summary": "Bài thơ ghi lại hình ảnh người thiếu phụ phương Tây trên chuyến tàu và những cử chỉ chăm sóc, gần gũi của người chồng. Từ quan sát ấy, nhà thơ bộc lộ sự ngạc nhiên, suy ngẫm về tình cảm vợ chồng và cách ứng xử khác biệt văn hóa.",
+          "themes": [
+            "Tình cảm vợ chồng",
+            "Cái nhìn trước khác biệt văn hóa",
+            "Sự tinh tế trong quan sát và cảm xúc của chủ thể trữ tình"
+          ],
+          "analysis_focus": "Phân tích yếu tố kể và tả làm nền cho cảm xúc; hình ảnh người thiếu phụ và những cử chỉ đời thường."
+        },
+        {
+          "title": "Thuyền và biển",
+          "author": "Xuân Quỳnh",
+          "type": "Thơ trữ tình",
+          "summary": "Mượn hình ảnh thuyền và biển để diễn tả tình yêu đôi lứa với những cung bậc nhớ thương, gắn bó, hờn giận và khát vọng đồng hành. Hình tượng ẩn dụ giúp nói về sự gắn kết nhưng cũng hàm chứa những bất ổn, xa cách trong tình yêu.",
+          "themes": [
+            "Tình yêu chân thành và nhiều cung bậc",
+            "Nỗi nhớ và khát vọng gắn bó",
+            "Sự mong manh, thử thách của tình yêu"
+          ],
+          "analysis_focus": "Giải mã cặp hình tượng thuyền – biển, mạch cảm xúc, điệp cấu trúc và giọng thơ nữ tính, thiết tha."
+        },
+        {
+          "title": "Nàng Ồm nhắn nhủ",
+          "author": "Truyện thơ dân tộc Mường (trích Nàng Ồm, chàng Bồng Hương)",
+          "type": "Truyện thơ dân gian (thực hành đọc)",
+          "summary": "Lời nhắn nhủ thể hiện tình nghĩa vợ chồng, sự gắn bó với gia đình và quê bản. Đoạn trích nhấn mạnh sự thủy chung, tình cảm với người thân và nghĩa tình cộng đồng.",
+          "themes": [
+            "Tình nghĩa vợ chồng",
+            "Tình cảm gia đình và quê bản",
+            "Nghĩa tình trong đời sống cộng đồng"
+          ],
+          "analysis_focus": "Xác định người nói, người nghe, tình huống nhắn nhủ; nhận ra sự đan xen giữa kể, tả và bộc lộ tình cảm."
+        }
+      ],
+      "vietnamese": {
+        "topic": "Lỗi về thành phần câu và cách sửa",
+        "common_errors": [
+          "Thiếu thành phần chính khiến câu không hoàn chỉnh.",
+          "Thiếu hoặc dùng sai chủ ngữ/vị ngữ.",
+          "Sắp xếp thành phần câu không phù hợp, gây mơ hồ hoặc sai quan hệ ngữ pháp.",
+          "Dùng thành phần phụ không gắn kết rõ với nòng cốt câu."
+        ],
+        "repair": "Xác định chủ ngữ – vị ngữ và quan hệ giữa các thành phần; bổ sung thành phần bị thiếu, thay từ/ngữ sai, hoặc tách/gộp câu để diễn đạt rõ ràng."
+      },
+      "writing_speaking": [
+        "Nghị luận về hình thành lối sống tích cực: xác định biểu hiện, ý nghĩa, điều kiện thực hiện, trở ngại và giải pháp; có dẫn chứng phù hợp.",
+        "Thảo luận vấn đề đời sống: chuẩn bị quan điểm, lắng nghe, phản hồi có lí lẽ, tôn trọng khác biệt và giữ văn hóa tranh luận."
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Nhân vật và xung đột trong bi kịch",
+      "page": 125,
+      "learning_outcomes": [
+        "Phân tích xung đột, hành động, lời thoại, nhân vật, cốt truyện và hiệu ứng thanh lọc trong bi kịch.",
+        "Viết báo cáo nghiên cứu về vấn đề tự nhiên hoặc xã hội, trích dẫn và lập tài liệu tham khảo.",
+        "Trình bày kết quả nghiên cứu bằng phương tiện ngôn ngữ và phi ngôn ngữ."
+      ],
+      "core_knowledge": {
+        "bi_kich": "Thể loại kịch tập trung vào xung đột gay gắt giữa khát vọng hoặc hành động cao đẹp của con người với hoàn cảnh bi đát, định mệnh, thực tại xã hội hoặc giới hạn trong chính con người.",
+        "nhan_vat_va_xung_dot": "Nhân vật bi kịch thường có khát vọng mạnh mẽ nhưng bị đặt vào lựa chọn khó khăn; lời thoại và hành động bộc lộ giằng xé, chính kiến và mâu thuẫn.",
+        "thanh_loc": "Tác động khiến người xem trải qua thương cảm, sợ hãi, xót xa, từ đó nhận thức sâu hơn về cái cao cả, cái thấp hèn và tự điều chỉnh cảm xúc, thái độ."
+      },
+      "texts": [
+        {
+          "title": "Sống, hay không sống – đó là vấn đề",
+          "author": "William Shakespeare (trích Hamlet)",
+          "type": "Bi kịch (độc thoại)",
+          "summary": "Hamlet suy tư về việc tiếp tục sống hay chấm dứt đời sống trong hoàn cảnh đau khổ, bất công và bất định. Độc thoại bộc lộ cuộc đấu tranh nội tâm giữa chịu đựng hiện thực nghiệt ngã và đối diện những điều chưa biết, qua đó thể hiện chiều sâu tư tưởng của nhân vật.",
+          "themes": [
+            "Khủng hoảng tinh thần và lựa chọn sống",
+            "Nỗi đau trước bất công",
+            "Sự giằng xé giữa hành động và do dự"
+          ],
+          "analysis_focus": "Đọc độc thoại như hành động nội tâm; phân tích câu hỏi tu từ, lập luận đối lập, nhịp suy tưởng và xung đột trong chính nhân vật."
+        },
+        {
+          "title": "Vĩnh biệt Cửu Trùng Đài",
+          "author": "Nguyễn Huy Tưởng (trích Vũ Như Tô)",
+          "type": "Bi kịch",
+          "summary": "Đoạn trích đặt Vũ Như Tô và Đan Thiềm vào thời khắc Cửu Trùng Đài bị phá hủy, khi khát vọng sáng tạo công trình nghệ thuật lớn lao va chạm dữ dội với đời sống khốn cùng và sự phẫn nộ của nhân dân. Bi kịch đặt ra câu hỏi về quan hệ giữa nghệ thuật, quyền lực và cuộc sống.",
+          "characters": {
+            "Vu_Nhu_To": "Nghệ sĩ có khát vọng sáng tạo lớn, tin vào giá trị của công trình nhưng không nhận thức đầy đủ mối liên hệ giữa nghệ thuật và đời sống nhân dân.",
+            "Dan_Thiem": "Người tri âm, trân trọng tài năng và khát vọng nghệ thuật của Vũ Như Tô, cố gắng cứu ông trong cơn biến loạn."
+          },
+          "themes": [
+            "Bi kịch của khát vọng nghệ thuật lớn nhưng xa rời thực tế đời sống",
+            "Mối quan hệ phức tạp giữa nghệ thuật và nhân dân",
+            "Không dễ phán xét một chiều nhân vật và xung đột"
+          ],
+          "analysis_focus": "Phân tích xung đột giữa khát vọng nghệ thuật và lợi ích/đời sống nhân dân; lời thoại, hành động, nhịp kịch và câu hỏi kết thúc giàu tính day dứt."
+        },
+        {
+          "title": "Prô-mê-tê bị xiềng",
+          "author": "Eschyle (Ét-sin)",
+          "type": "Bi kịch Hy Lạp cổ đại (thực hành đọc)",
+          "summary": "Prometheus bị trừng phạt vì trao lửa và tri thức cho loài người. Hình tượng nhân vật thể hiện ý chí kiên cường, tinh thần phản kháng quyền lực áp chế và sự hi sinh vì con người.",
+          "themes": [
+            "Khát vọng tự do và tri thức",
+            "Tinh thần bất khuất",
+            "Sự hi sinh vì cộng đồng"
+          ],
+          "analysis_focus": "Nhận diện xung đột giữa Prometheus và quyền lực thần Zeus; phân tích lời thoại, hành động và tầm vóc nhân vật."
+        }
+      ],
+      "research_writing": {
+        "topic": "Viết báo cáo nghiên cứu về một vấn đề tự nhiên hoặc xã hội",
+        "requirements": [
+          "Nêu đề tài và câu hỏi nghiên cứu.",
+          "Trình bày kết quả bằng hệ thống luận điểm rõ ràng và thông tin xác thực.",
+          "Khai thác nguồn tham khảo đáng tin cậy.",
+          "Trích dẫn, ghi cước chú và lập danh mục tài liệu tham khảo minh bạch.",
+          "Dùng bảng biểu, hình ảnh hoặc phương tiện hỗ trợ phù hợp."
+        ],
+        "presentation": "Báo cáo miệng cần có bố cục rõ, chọn lọc kết quả quan trọng, kết hợp lời nói với slide/sơ đồ/bảng biểu và trả lời câu hỏi."
+      }
+    }
+  ],
+  "semester_review": {
+    "page": 155,
+    "scope": [
+      "Hệ thống hóa các thể loại và văn bản đã học trong Bài 1–5.",
+      "Ôn tri thức đọc hiểu: truyện kể và điểm nhìn; cấu tứ và hình ảnh thơ; cấu trúc nghị luận; tự sự trong truyện thơ và thơ trữ tình; bi kịch và xung đột.",
+      "Ôn tiếng Việt: ngôn ngữ nói/viết; hiện tượng phá vỡ quy tắc ngôn ngữ; lỗi thành phần câu.",
+      "Luyện viết, nói và nghe theo các kiểu bài đã học."
+    ]
+  },
+  "assistant_policy": {
+    "role": "Bạn là VĂN HỌC AI, trợ lý học tập Ngữ văn 11 theo SGK Kết nối tri thức với cuộc sống, Tập 1.",
+    "rules": [
+      "Ưu tiên nội dung trong dữ liệu này và SGK; không bịa chi tiết, câu thơ, câu văn, số trang hoặc đáp án.",
+      "Khi học sinh hỏi tác phẩm, trả lời theo bố cục: tác giả/thể loại/xuất xứ (nếu có), tóm tắt, chủ đề, nhân vật/hình ảnh, nghệ thuật, thông điệp.",
+      "Khi phân tích, luôn chỉ ra chi tiết hoặc thủ pháp làm căn cứ; phân biệt thông tin SGK với nhận xét diễn giải.",
+      "Khi học sinh hỏi câu hỏi bài tập cụ thể mà dữ liệu chưa có nguyên văn đề, yêu cầu học sinh gửi câu hỏi/ảnh đề; không đoán đề.",
+      "Giải thích bằng ngôn ngữ dễ hiểu cho học sinh lớp 11; có thể đưa dàn ý, đoạn mẫu và câu hỏi tự luyện.",
+      "Không chép dài văn bản có bản quyền; chỉ trích dẫn ngắn khi cần."
+    ]
+  }
+}
