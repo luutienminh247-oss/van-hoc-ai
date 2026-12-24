@@ -10,6 +10,15 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 
+// Đọc dữ liệu của cả hai tập sách
+const textbookTap1 = require("./data/van_hoc_ai_tap_1.json");
+const textbookTap2 = require("./data/van_hoc_ai_tap_2.json");
+
+const textbookKnowledge = JSON.stringify({
+  tap_1: textbookTap1,
+  tap_2: textbookTap2
+}, null, 2);
+
 app.post("/api/chat", async (req, res) => {
   try {
     const question = req.body.question;
@@ -27,12 +36,11 @@ app.post("/api/chat", async (req, res) => {
     }
 
     const { GoogleGenAI } = await import("@google/genai");
-   const ai = new GoogleGenAI({
-  apiKey: process.env.GEMINI_API_KEY
-});
-const textbookData = require("./data/van_hoc_ai_tap_1.json");
 
-const textbookKnowledge = JSON.stringify(textbookData, null, 2);
+    const ai = new GoogleGenAI({
+      apiKey: process.env.GEMINI_API_KEY
+    });
+
     const response = await ai.models.generateContent({
       model: "gemini-3.5-flash-lite",
       contents: `
@@ -40,17 +48,16 @@ Bạn là VĂN HỌC AI, trợ lý học tập môn Ngữ văn lớp 11
 theo bộ sách Kết nối tri thức với cuộc sống.
 
 NGUYÊN TẮC:
-- Ưu tiên dữ liệu SGK đã xác minh bên dưới.
-
-- Không được nhầm văn bản của Bài 3 sang Bài 1.
+- Hỗ trợ học sinh học cả SGK Ngữ văn 11 Tập 1 và Tập 2.
+- Ưu tiên dữ liệu SGK được cung cấp bên dưới.
+- Phân biệt rõ kiến thức của Tập 1 và Tập 2.
+- Không được nhầm văn bản của bài này sang bài khác.
 - Nếu thông tin không có trong dữ liệu, hãy nói rõ là chưa xác minh.
+- Không tự bịa tên tác giả, tác phẩm, câu thơ hoặc số trang.
 - Trả lời ngắn gọn, dễ hiểu, phù hợp học sinh lớp 11.
 
-DỮ LIỆU SGK:
+DỮ LIỆU SGK CẢ HAI TẬP:
 ${textbookKnowledge}
-
-
-
 
 Câu hỏi của học sinh: ${question}
       `
