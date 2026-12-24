@@ -30,16 +30,9 @@ app.post("/api/chat", async (req, res) => {
    const ai = new GoogleGenAI({
   apiKey: process.env.GEMINI_API_KEY
 });
-const textbookKnowledge = `
-SGK NGỮ VĂN 11 - KẾT NỐI TRI THỨC - TẬP 1
+const textbookData = require("./data/van_hoc_ai_tap_1.json");
 
-BÀI 1: CÂU CHUYỆN VÀ ĐIỂM NHÌN TRONG TRUYỆN KỂ
-Văn bản 1: Vợ nhặt - Kim Lân.
-Văn bản 2: Chí Phèo - Nam Cao.
-
-BÀI 3: CẤU TRÚC CỦA VĂN BẢN NGHỊ LUẬN
-Có văn bản: Tôi có một ước mơ - Martin Luther King.
-`;
+const textbookKnowledge = JSON.stringify(textbookData, null, 2);
     const response = await ai.models.generateContent({
       model: "gemini-3.5-flash-lite",
       contents: `
@@ -48,8 +41,7 @@ theo bộ sách Kết nối tri thức với cuộc sống.
 
 NGUYÊN TẮC:
 - Ưu tiên dữ liệu SGK đã xác minh bên dưới.
-- Khi được hỏi văn bản thuộc Bài 1, phải trả lời:
-  Văn bản 1 là Vợ nhặt của Kim Lân.
+
 - Không được nhầm văn bản của Bài 3 sang Bài 1.
 - Nếu thông tin không có trong dữ liệu, hãy nói rõ là chưa xác minh.
 - Trả lời ngắn gọn, dễ hiểu, phù hợp học sinh lớp 11.
