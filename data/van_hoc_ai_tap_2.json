@@ -1,0 +1,640 @@
+{
+  "metadata": {
+    "project": "VĂN HỌC AI",
+    "subject": "Ngữ văn",
+    "grade": 11,
+    "book_series": "Kết nối tri thức với cuộc sống",
+    "volume": 2,
+    "language": "vi",
+    "description": "Tài liệu học tập được biên soạn, diễn đạt lại để hỗ trợ chatbot trả lời câu hỏi về Ngữ văn 11 Tập 2. Không thay thế SGK.",
+    "coverage": [
+      "Bài 6",
+      "Bài 7",
+      "Bài 8",
+      "Bài 9",
+      "Ôn tập học kì II"
+    ],
+    "sources": [
+      {
+        "title": "Mục lục SGK Ngữ văn 11 Tập 2 – OLM",
+        "url": "https://thlehongphonght.olm.vn/index.php/thu-vien-so/doc-sach/sach.4503064411.4503064411"
+      },
+      {
+        "title": "SGK Ngữ văn 11 Tập 2 – đọc trực tuyến",
+        "url": "https://sachgiaokhoa.aistudybuddy.net/sach-online/lop-11/ngu-van-11-tap-2/"
+      },
+      {
+        "title": "Hướng dẫn học tập Ngữ văn 11 Tập 2 – FQA",
+        "url": "https://fqa.vn/giai-bai-tap-sgk/bo-sach/sgk-ngu-van-11-ket-noi-tri-thuc-voi-cuoc-song-tap-2-e51615.html"
+      },
+      {
+        "title": "Ôn tập: Hệ thống hóa kiến thức đã học",
+        "url": "https://loigiaihay.com/soan-bai-he-thong-hoa-kien-thuc-da-hoc-sgk-ngu-van-11-tap-2-ket-noi-tri-thuc-chi-tiet-a139975.html"
+      }
+    ],
+    "content_note": "Các phần tóm lược và câu hỏi dưới đây là nội dung học tập diễn đạt lại theo mục lục và tri thức phổ thông liên quan. Với câu hỏi yêu cầu trích dẫn nguyên văn, số trang hoặc chi tiết văn bản, cần đối chiếu bản SGK chính thức."
+  },
+  "lessons": [
+    {
+      "id": "tap2_bai6",
+      "volume": 2,
+      "lesson_number": 6,
+      "title": "Nguyễn Du – Những điều trông thấy mà đau đớn lòng",
+      "keywords": [
+        "Nguyễn Du",
+        "Truyện Kiều",
+        "Trao duyên",
+        "Độc Tiểu Thanh kí",
+        "lặp cấu trúc",
+        "phép đối",
+        "thuyết minh văn học"
+      ],
+      "learning_goals": [
+        "Nêu được những nét chính về cuộc đời, sự nghiệp và giá trị sáng tác của Nguyễn Du.",
+        "Phân tích được bi kịch tình yêu, tâm trạng và nghệ thuật miêu tả nội tâm trong đoạn trích Trao duyên.",
+        "Cảm nhận được tấm lòng nhân đạo và nỗi niềm tri âm của Nguyễn Du qua Độc Tiểu Thanh kí.",
+        "Nhận biết tác dụng của phép lặp cấu trúc và phép đối.",
+        "Biết lập dàn ý và viết bài thuyết minh về một tác phẩm văn học."
+      ],
+      "knowledge": {
+        "author_nguyen_du": {
+          "overview": "Nguyễn Du (1765–1820), tên chữ Tố Như, hiệu Thanh Hiên, là đại thi hào dân tộc. Sáng tác của ông thể hiện vốn hiểu biết sâu rộng về đời sống, ngôn ngữ tinh luyện và tấm lòng thương cảm sâu sắc đối với con người, nhất là những người tài hoa nhưng bất hạnh.",
+          "contributions": [
+            "Đưa tiếng Việt văn học lên trình độ nghệ thuật đặc sắc.",
+            "Khắc họa sâu sắc số phận con người trong xã hội cũ.",
+            "Kết hợp cảm hứng hiện thực với tinh thần nhân đạo."
+          ],
+          "major_works": [
+            "Truyện Kiều",
+            "Văn chiêu hồn",
+            "Thanh Hiên thi tập",
+            "Nam trung tạp ngâm",
+            "Bắc hành tạp lục"
+          ]
+        },
+        "trao_duyen": {
+          "work": "Đoạn trích Truyện Kiều của Nguyễn Du.",
+          "situation": "Sau biến cố gia đình, Kiều phải hi sinh tình yêu với Kim Trọng. Nàng nhờ Thúy Vân thay mình nối duyên với Kim Trọng, đồng thời trao lại những kỉ vật tình yêu.",
+          "central_content": "Đoạn trích diễn tả nỗi đau đớn, giằng xé của Thúy Kiều khi trao duyên. Việc nhờ cậy Thúy Vân cho thấy tình thế éo le và sự hi sinh của Kiều; những lời dặn dò về kỉ vật bộc lộ tình yêu sâu nặng, mặc cảm và dự cảm về bi kịch.",
+          "analysis_points": [
+            "Lời nhờ cậy được lựa chọn tinh tế, vừa tha thiết vừa như đặt người nghe vào tình thế khó từ chối.",
+            "Kiều kể lại mối tình và hoàn cảnh éo le để Thúy Vân hiểu, cảm thông.",
+            "Kỉ vật trở thành vật chứng của tình yêu, khiến việc trao duyên không thể làm Kiều nguôi ngoai.",
+            "Tâm trạng chuyển từ cố nén đau để thuyết phục em sang đau đớn, tuyệt vọng khi đối diện sự thật mất tình yêu."
+          ],
+          "artistic_features": [
+            "Miêu tả tâm lí tinh tế qua lời thoại và độc thoại.",
+            "Ngôn ngữ giàu sức gợi, sử dụng thành ngữ và điển cố.",
+            "Kết hợp kể chuyện với biểu hiện cảm xúc."
+          ]
+        },
+        "doc_tieu_thanh_ki": {
+          "work": "Bài thơ chữ Hán của Nguyễn Du, thường được hiểu là tiếng lòng trước số phận bất hạnh của nàng Tiểu Thanh và những người tài hoa bị vùi dập.",
+          "central_content": "Tác phẩm thể hiện niềm thương cảm với người phụ nữ tài sắc nhưng bất hạnh, sự xót xa trước sức hủy hoại của thời gian và bất công, đồng thời bộc lộ nỗi cô đơn và khát vọng được người đời sau thấu hiểu của nhà thơ.",
+          "analysis_points": [
+            "Cảnh vật và dấu tích còn lại gợi sự tàn phá, mất mát.",
+            "Nỗi thương người chuyển thành suy tư về số phận chung của những con người có tài, có tình.",
+            "Câu hỏi hướng về hậu thế thể hiện nhu cầu tri âm vượt qua giới hạn thời gian."
+          ],
+          "themes": [
+            "Giá trị nhân đạo",
+            "Sự đồng cảm với người tài hoa bạc mệnh",
+            "Khát vọng tri âm"
+          ]
+        },
+        "language_practice": {
+          "lap_cau_truc": "Lặp cấu trúc là việc lặp lại mô hình cú pháp ở các vế hoặc câu. Tác dụng có thể là nhấn mạnh ý, tạo nhịp điệu, liên kết các ý và làm nổi bật cảm xúc.",
+          "doi": "Phép đối đặt các từ ngữ, hình ảnh hoặc vế câu tương xứng trong quan hệ hài hòa hay tương phản. Tác dụng là làm ý thơ cân xứng, cô đọng, nhấn mạnh sự tương đồng hoặc đối lập.",
+          "how_to_analyze": [
+            "Chỉ ra chính xác các yếu tố được lặp hoặc đối.",
+            "Nêu quan hệ ngữ nghĩa và cấu trúc giữa chúng.",
+            "Giải thích tác dụng trong ngữ cảnh cụ thể, tránh chỉ gọi tên biện pháp."
+          ]
+        },
+        "writing": {
+          "task": "Viết văn bản thuyết minh về một tác phẩm văn học.",
+          "outline": {
+            "opening": "Giới thiệu tác phẩm, tác giả và lí do lựa chọn.",
+            "body": [
+              "Thông tin khái quát về tác giả, hoàn cảnh hoặc vị trí tác phẩm.",
+              "Giới thiệu thể loại, đề tài, nội dung chính.",
+              "Thuyết minh những đặc sắc nghệ thuật và giá trị của tác phẩm.",
+              "Có thể nêu dẫn chứng tiêu biểu, nhận xét và đánh giá."
+            ],
+            "ending": "Khẳng định giá trị, sức sống hoặc ý nghĩa của tác phẩm."
+          },
+          "requirements": [
+            "Thông tin chính xác, có chọn lọc.",
+            "Bố cục rõ ràng, diễn đạt khách quan nhưng có thể kết hợp nhận xét.",
+            "Dẫn chứng phù hợp và ghi rõ nguồn khi sử dụng."
+          ]
+        }
+      },
+      "practice_reading": [
+        {
+          "title": "Chí khí anh hùng",
+          "note": "Đoạn trích trong Truyện Kiều khắc họa khát vọng lập nghiệp, tư thế và quyết tâm lên đường của Từ Hải; chú ý bút pháp lí tưởng hóa nhân vật và ngôn ngữ trang trọng."
+        },
+        {
+          "title": "Mộng đắc thái liên (Mơ được hái sen)",
+          "note": "Khi đọc, chú ý hình ảnh sen, không gian mộng và sắc thái trữ tình; cần dựa vào bản dịch/bản phiên âm trong SGK để phân tích chính xác."
+        }
+      ],
+      "qa": [
+        {
+          "q": "Vì sao Nguyễn Du được xem là nhà thơ nhân đạo lớn?",
+          "a": "Vì sáng tác của ông quan tâm sâu sắc đến số phận con người, cảm thông với người đau khổ, lên án những thế lực chà đạp quyền sống và trân trọng vẻ đẹp, khát vọng của con người."
+        },
+        {
+          "q": "Hoàn cảnh trao duyên trong Truyện Kiều là gì?",
+          "a": "Kiều phải bán mình để cứu gia đình nên không thể giữ lời thề tình yêu với Kim Trọng. Nàng nhờ Thúy Vân thay mình kết duyên với chàng."
+        },
+        {
+          "q": "Tâm trạng Thúy Kiều trong Trao duyên diễn biến như thế nào?",
+          "a": "Ban đầu Kiều cố nén đau để nhờ em; tiếp đó nàng trao kỉ vật nhưng vẫn ý thức sâu sắc tình yêu chưa thể mất; cuối cùng nỗi đau và tuyệt vọng trào dâng."
+        },
+        {
+          "q": "Độc Tiểu Thanh kí thể hiện tư tưởng gì?",
+          "a": "Bài thơ thể hiện niềm thương cảm với người phụ nữ tài sắc bất hạnh, suy tư về số phận người tài hoa và khát vọng tìm được người tri âm."
+        },
+        {
+          "q": "Phân biệt lặp cấu trúc và phép đối.",
+          "a": "Lặp cấu trúc nhắc lại cùng mô hình cú pháp để nhấn mạnh, tạo nhịp; phép đối tổ chức các yếu tố tương xứng, có thể tương đồng hoặc tương phản, để làm nổi bật ý."
+        }
+      ]
+    },
+    {
+      "id": "tap2_bai7",
+      "volume": 2,
+      "lesson_number": 7,
+      "title": "Ghi chép và tưởng tượng trong kí",
+      "keywords": [
+        "kí",
+        "tùy bút",
+        "tản văn",
+        "truyện kí",
+        "tự sự",
+        "trữ tình",
+        "hư cấu",
+        "phi hư cấu",
+        "Hoàng Phủ Ngọc Tường"
+      ],
+      "learning_goals": [
+        "Nhận biết đặc điểm của kí và một số tiểu loại kí.",
+        "Phân tích sự kết hợp giữa tự sự và trữ tình trong tùy bút, tản văn.",
+        "Nhận biết quan hệ giữa yếu tố hư cấu và phi hư cấu trong truyện kí.",
+        "Đánh giá vai trò của cái tôi tác giả, chi tiết ghi chép và liên tưởng."
+      ],
+      "knowledge": {
+        "genre": {
+          "ki": "Kí là nhóm thể loại văn xuôi thường ghi lại người thật, việc thật, sự việc có cơ sở từ đời sống; tác phẩm có thể kết hợp quan sát, ghi chép, suy ngẫm, cảm xúc và một mức độ tổ chức nghệ thuật.",
+          "tuy_but": "Tùy bút có tính chủ quan và tự do cao, bố cục linh hoạt, thường lấy một sự vật hoặc sự việc làm điểm tựa cho dòng liên tưởng, cảm xúc và suy ngẫm của người viết.",
+          "tan_van": "Tản văn là dạng văn xuôi ngắn, thường kết hợp kể, tả, biểu cảm và bình luận; cấu trúc linh hoạt, thể hiện rõ dấu ấn cá nhân.",
+          "truyen_ki": "Truyện kí kể về con người và sự việc có thật hoặc dựa trên chất liệu đời sống, nhưng được tổ chức bằng nghệ thuật tự sự; cần phân biệt dữ kiện thực với cách lựa chọn, sắp xếp và tái hiện của người viết.",
+          "tu_su_va_tru_tinh": "Tự sự tái hiện sự việc, nhân vật, diễn biến; trữ tình bộc lộ cảm xúc, thái độ và suy tưởng. Hai yếu tố có thể đan xen, giúp kí vừa cung cấp trải nghiệm vừa tạo chiều sâu cảm xúc.",
+          "hu_cau_va_phi_hu_cau": "Phi hư cấu gắn với sự kiện, con người và tư liệu thực; hư cấu là sự sáng tạo, tổ chức hoặc tái hiện nghệ thuật. Khi đọc truyện kí, cần xem xét mức độ và chức năng của từng yếu tố, không mặc định mọi chi tiết đều là tư liệu lịch sử."
+        },
+        "texts": [
+          {
+            "title": "Ai đã đặt tên cho dòng sông?",
+            "author": "Hoàng Phủ Ngọc Tường",
+            "genre": "Bút kí",
+            "summary": "Tác phẩm khám phá vẻ đẹp sông Hương trong quan hệ với thiên nhiên, lịch sử, văn hóa và con người xứ Huế. Dòng sông được nhìn từ nhiều góc độ, vừa giàu chất khảo cứu vừa đậm cảm xúc, liên tưởng và chất thơ.",
+            "analysis": [
+              "Cái tôi uyên bác, tài hoa của người viết.",
+              "Cách kết hợp tri thức địa lí, lịch sử, văn hóa với cảm xúc trữ tình.",
+              "Hình tượng sông Hương được khám phá trong nhiều trạng thái và mối quan hệ."
+            ]
+          },
+          {
+            "title": "Và tôi vẫn muốn mẹ...",
+            "genre": "Văn bản kí/tự sự giàu cảm xúc theo SGK",
+            "summary": "Khi học văn bản, tập trung xác định người kể, tình huống, những chi tiết đời sống và cảm xúc được bộc lộ; chú ý cách trải nghiệm cá nhân gợi suy nghĩ về tình mẫu tử và nhu cầu yêu thương.",
+            "analysis": [
+              "Tìm chi tiết làm điểm tựa cho cảm xúc.",
+              "Phân biệt sự việc được kể với suy ngẫm của người viết.",
+              "Không suy diễn thông tin tiểu sử khi văn bản không cung cấp."
+            ]
+          },
+          {
+            "title": "Cà Mau quê xứ",
+            "summary": "Văn bản gợi vẻ đẹp vùng đất Cà Mau qua cảnh sắc, con người, nếp sống và bản sắc địa phương. Chú ý sự kết hợp giữa quan sát thực tế, hồi ức và tình cảm gắn bó với quê xứ.",
+            "analysis": [
+              "Chi tiết địa phương tạo tính chân thực.",
+              "Ngôn ngữ và hình ảnh góp phần thể hiện sắc thái vùng miền.",
+              "Cảm xúc của người viết giúp cảnh vật mang ý nghĩa văn hóa."
+            ]
+          }
+        ],
+        "language_practice": {
+          "topic": "Một số hiện tượng phá vỡ những quy tắc ngôn ngữ thông thường: đặc điểm và tác dụng (tiếp theo).",
+          "explanation": "Trong sáng tác, người viết đôi khi cố ý thay đổi trật tự từ, kết hợp từ khác lạ, tỉnh lược hoặc tạo cấu trúc không theo lối diễn đạt thông thường để tạo hiệu quả nghệ thuật.",
+          "analysis_steps": [
+            "Xác định cách diễn đạt khác quy tắc thông thường.",
+            "Đối chiếu với cách diễn đạt thông thường có thể có.",
+            "Giải thích hiệu quả nhấn mạnh, gợi hình, gợi cảm, tạo nhịp hoặc thể hiện cá tính."
+          ]
+        },
+        "writing": {
+          "task": "Viết văn bản thuyết minh về một sự vật, hiện tượng trong đời sống xã hội.",
+          "outline": {
+            "opening": "Giới thiệu sự vật hoặc hiện tượng xã hội cần thuyết minh.",
+            "body": [
+              "Nêu khái niệm, biểu hiện và bối cảnh.",
+              "Trình bày nguyên nhân, đặc điểm hoặc cách thức hoạt động nếu phù hợp.",
+              "Phân tích tác động, ý nghĩa, vấn đề đặt ra.",
+              "Dùng số liệu, dẫn chứng đáng tin cậy và giải thích nguồn."
+            ],
+            "ending": "Khái quát ý nghĩa và thông điệp nhận thức."
+          }
+        }
+      },
+      "practice_reading": [
+        {
+          "title": "Cây diêm cuối cùng",
+          "note": "Chú ý tình huống, chi tiết then chốt, diễn biến tâm lí và ý nghĩa biểu tượng của hình ảnh trung tâm; căn cứ văn bản SGK để xác định chính xác."
+        }
+      ],
+      "qa": [
+        {
+          "q": "Kí có đặc điểm gì nổi bật?",
+          "a": "Kí thường dựa trên chất liệu người thật, việc thật hoặc trải nghiệm có thật, đồng thời kết hợp ghi chép, quan sát, cảm xúc và suy ngẫm của người viết."
+        },
+        {
+          "q": "Tùy bút khác tản văn như thế nào?",
+          "a": "Cả hai đều linh hoạt và giàu dấu ấn cá nhân. Tùy bút thường phát triển dòng liên tưởng, cảm xúc từ một đối tượng hoặc sự việc; tản văn thường là dạng văn xuôi ngắn, có thể kết hợp nhiều phương thức biểu đạt."
+        },
+        {
+          "q": "Tác dụng của sự kết hợp tự sự và trữ tình trong kí?",
+          "a": "Tự sự giúp người đọc hình dung sự việc và trải nghiệm; trữ tình bộc lộ cảm xúc, thái độ, suy tưởng, khiến câu chuyện có chiều sâu và sức truyền cảm."
+        },
+        {
+          "q": "Vẻ đẹp sông Hương trong Ai đã đặt tên cho dòng sông? được thể hiện qua những phương diện nào?",
+          "a": "Có thể triển khai qua vẻ đẹp thiên nhiên, hành trình địa lí, chiều sâu lịch sử, bản sắc văn hóa Huế và vẻ đẹp trong cảm nhận giàu chất thơ của Hoàng Phủ Ngọc Tường."
+        }
+      ]
+    },
+    {
+      "id": "tap2_bai8",
+      "volume": 2,
+      "lesson_number": 8,
+      "title": "Cấu trúc của văn bản thông tin",
+      "keywords": [
+        "văn bản thông tin",
+        "cấu trúc",
+        "mạch lạc",
+        "dữ liệu",
+        "phương tiện phi ngôn ngữ",
+        "Nữ phóng viên đầu tiên",
+        "trí tuệ nhân tạo",
+        "Paralympic"
+      ],
+      "learning_goals": [
+        "Nhận biết mục đích, thông tin chính, bố cục và cách tổ chức dữ liệu trong văn bản thông tin.",
+        "Phân tích mối liên hệ giữa nhan đề, đề mục, đoạn văn, hình ảnh, biểu đồ và chú thích.",
+        "Đánh giá hiệu quả của phương tiện phi ngôn ngữ và độ tin cậy của thông tin.",
+        "Viết văn bản thuyết minh về sự vật hoặc hiện tượng trong tự nhiên."
+      ],
+      "knowledge": {
+        "information_text": {
+          "definition": "Văn bản thông tin là văn bản chủ yếu nhằm cung cấp, giải thích hoặc phổ biến tri thức về một sự vật, hiện tượng, vấn đề hay lĩnh vực.",
+          "common_structures": [
+            {
+              "type": "Trật tự thời gian",
+              "description": "Sắp xếp thông tin theo trình tự trước – sau hoặc các giai đoạn phát triển."
+            },
+            {
+              "type": "Trật tự nhân quả",
+              "description": "Trình bày nguyên nhân, diễn biến và kết quả hoặc tác động."
+            },
+            {
+              "type": "Theo mức độ quan trọng",
+              "description": "Đưa thông tin quan trọng lên trước hoặc tổ chức theo thứ bậc."
+            },
+            {
+              "type": "So sánh – tương phản",
+              "description": "Đặt các đối tượng cạnh nhau để làm rõ điểm giống và khác."
+            },
+            {
+              "type": "Phân loại hoặc theo quan hệ bộ phận – toàn thể",
+              "description": "Chia vấn đề thành nhóm, phương diện hoặc thành phần."
+            }
+          ],
+          "coherence": "Mạch lạc thể hiện ở sự thống nhất chủ đề, trình tự hợp lí và quan hệ rõ ràng giữa các phần. Cần xem đề mục, câu chủ đề, từ nối, số liệu và chú thích có hỗ trợ nhau hay không.",
+          "evaluation": [
+            "Xác định mục đích và đối tượng người đọc.",
+            "Tìm thông tin chính và các thông tin hỗ trợ.",
+            "Nhận diện cách sắp xếp thông tin.",
+            "Kiểm tra nguồn, thời điểm, tác giả và bằng chứng.",
+            "Đánh giá thông tin có đầy đủ, cân bằng, dễ hiểu và phù hợp mục đích không."
+          ]
+        },
+        "texts": [
+          {
+            "title": "Nữ phóng viên đầu tiên",
+            "author": "Trần Nhật Vy",
+            "summary": "Văn bản giới thiệu một nhân vật nữ tiên phong trong hoạt động báo chí. Khi đọc cần chú ý cách văn bản lựa chọn mốc thời gian, sự kiện, tư liệu và chi tiết để làm nổi bật vai trò của nhân vật trong lịch sử báo chí.",
+            "analysis": [
+              "Xác định nhân vật trung tâm và đóng góp được giới thiệu.",
+              "Theo dõi trình tự sự kiện và tư liệu.",
+              "Đánh giá cách nhan đề, đề mục và dữ kiện định hướng người đọc."
+            ]
+          },
+          {
+            "title": "Trí thông minh nhân tạo",
+            "source": "Trích 50 ý tưởng về tương lai, Richard Watson",
+            "summary": "Văn bản cung cấp góc nhìn về trí thông minh nhân tạo (AI), một lĩnh vực công nghệ có khả năng thực hiện một số nhiệm vụ thường đòi hỏi trí thông minh của con người. Khi đọc, phân biệt thông tin giải thích khái niệm, ví dụ ứng dụng, dự báo và nhận định của tác giả.",
+            "analysis": [
+              "Phân biệt năng lực của hệ thống AI với trí tuệ và trách nhiệm của con người.",
+              "Xem xét ví dụ và dữ liệu được dùng để minh họa.",
+              "Nhận ra dự báo về tương lai không đồng nghĩa với sự kiện chắc chắn đã xảy ra."
+            ]
+          },
+          {
+            "title": "Pa-ra-lim-pích: Một lịch sử chữa lành những vết thương",
+            "author": "Huy Đăng",
+            "summary": "Văn bản giới thiệu lịch sử và ý nghĩa của phong trào thể thao Paralympic, nhấn mạnh khả năng phục hồi, nghị lực, cơ hội tham gia và sự tôn trọng đối với vận động viên khuyết tật.",
+            "analysis": [
+              "Theo dõi các mốc phát triển và bối cảnh lịch sử.",
+              "Làm rõ mối liên hệ giữa thể thao, phục hồi và hòa nhập xã hội.",
+              "Chú ý dữ liệu, hình ảnh và chú thích minh họa."
+            ]
+          }
+        ],
+        "language_practice": {
+          "topic": "Sử dụng phương tiện phi ngôn ngữ.",
+          "definition": "Phương tiện phi ngôn ngữ là các yếu tố truyền tải thông tin không bằng câu chữ thông thường, chẳng hạn hình ảnh, sơ đồ, bản đồ, biểu đồ, bảng số liệu, kí hiệu và màu sắc.",
+          "effects": [
+            "Minh họa trực quan cho nội dung.",
+            "Tóm tắt dữ liệu phức tạp.",
+            "Làm rõ quan hệ, xu hướng hoặc so sánh.",
+            "Thu hút và định hướng sự chú ý của người đọc."
+          ],
+          "cautions": [
+            "Phải có chú thích hoặc đơn vị đo rõ ràng.",
+            "Không được làm sai lệch tỉ lệ hoặc ngữ cảnh.",
+            "Cần ghi nguồn và thời điểm của số liệu.",
+            "Phương tiện phải phục vụ nội dung, không chỉ để trang trí."
+          ]
+        },
+        "writing": {
+          "task": "Viết văn bản thuyết minh về một sự vật, hiện tượng trong tự nhiên.",
+          "outline": {
+            "opening": "Giới thiệu sự vật hoặc hiện tượng tự nhiên.",
+            "body": [
+              "Nêu khái niệm và đặc điểm nhận biết.",
+              "Giải thích nguyên nhân, cơ chế hoặc quá trình hình thành.",
+              "Trình bày diễn biến, phân loại, vai trò hoặc tác động.",
+              "Sử dụng số liệu, sơ đồ, hình ảnh và nguồn đáng tin cậy khi cần."
+            ],
+            "ending": "Khái quát ý nghĩa, tác động hoặc lưu ý về bảo vệ môi trường."
+          }
+        }
+      },
+      "practice_reading": [
+        {
+          "title": "Ca nhạc ở Miệt Vườn",
+          "author": "Sơn Nam",
+          "note": "Chú ý tư liệu văn hóa, cách giới thiệu sinh hoạt âm nhạc Nam Bộ và mối liên hệ giữa thông tin, quan sát và giọng điệu người viết."
+        }
+      ],
+      "qa": [
+        {
+          "q": "Văn bản thông tin có mục đích gì?",
+          "a": "Chủ yếu cung cấp, giải thích hoặc phổ biến tri thức về sự vật, hiện tượng hay vấn đề để người đọc hiểu đúng và có cơ sở nhận thức."
+        },
+        {
+          "q": "Kể tên một số cách tổ chức thông tin thường gặp.",
+          "a": "Theo trình tự thời gian, quan hệ nhân quả, mức độ quan trọng, so sánh – tương phản và quan hệ phân loại hoặc bộ phận – toàn thể."
+        },
+        {
+          "q": "Làm thế nào đánh giá hiệu quả cấu trúc văn bản thông tin?",
+          "a": "Xem cấu trúc có phù hợp mục đích và đối tượng đọc không; thông tin có logic, mạch lạc, đủ bằng chứng và dễ tra cứu không; các phương tiện minh họa có hỗ trợ nội dung không."
+        },
+        {
+          "q": "Phương tiện phi ngôn ngữ có tác dụng gì?",
+          "a": "Giúp trình bày thông tin trực quan, cô đọng dữ liệu, làm rõ so sánh hoặc xu hướng và tăng khả năng tiếp nhận; cần chính xác, có chú thích và nguồn."
+        },
+        {
+          "q": "Khi đọc văn bản về AI cần lưu ý điều gì?",
+          "a": "Phân biệt khái niệm, ứng dụng hiện có, ví dụ, ý kiến và dự báo; kiểm tra nguồn và không xem mọi dự đoán là sự thật chắc chắn."
+        }
+      ]
+    },
+    {
+      "id": "tap2_bai9",
+      "volume": 2,
+      "lesson_number": 9,
+      "title": "Lựa chọn và hành động",
+      "keywords": [
+        "Nguyễn Công Trứ",
+        "Bài ca ngất ngưởng",
+        "Nguyễn Đình Chiểu",
+        "Văn tế nghĩa sĩ Cần Giuộc",
+        "Albert Einstein",
+        "cộng đồng",
+        "cá thể",
+        "nghị luận nghệ thuật"
+      ],
+      "learning_goals": [
+        "Phân tích quan niệm sống và cá tính của nhân vật trữ tình trong Bài ca ngất ngưởng.",
+        "Cảm nhận vẻ đẹp người nghĩa sĩ nông dân và giá trị tư tưởng, nghệ thuật của Văn tế nghĩa sĩ Cần Giuộc.",
+        "Hiểu mối quan hệ giữa cá thể và cộng đồng qua văn bản nghị luận.",
+        "Biết một số cách giải thích nghĩa của từ.",
+        "Viết văn bản nghị luận về một tác phẩm nghệ thuật."
+      ],
+      "knowledge": {
+        "texts": [
+          {
+            "title": "Bài ca ngất ngưởng",
+            "author": "Nguyễn Công Trứ",
+            "genre": "Hát nói",
+            "summary": "Tác phẩm thể hiện ý thức cá nhân mạnh mẽ, bản lĩnh, tài năng và phong cách sống khác biệt của Nguyễn Công Trứ. Cái ngất ngưởng vừa là thái độ tự tin về nhân cách, tài năng và công danh, vừa là cách ứng xử tự do, không câu nệ khuôn phép tầm thường.",
+            "analysis": [
+              "Chú ý cách nhân vật trữ tình tự đánh giá tài năng, công trạng và bản lĩnh.",
+              "Phân tích giọng điệu tự tin, hóm hỉnh và sắc thái trào lộng.",
+              "Không đồng nhất ngất ngưởng với lối sống tùy tiện; cần đặt trong quan niệm nhân cách của tác giả."
+            ]
+          },
+          {
+            "title": "Văn tế nghĩa sĩ Cần Giuộc",
+            "author": "Nguyễn Đình Chiểu",
+            "genre": "Văn tế",
+            "summary": "Tác phẩm tưởng niệm những người nông dân đã đứng lên chống ngoại xâm và hi sinh. Hình tượng nghĩa sĩ bình dị, vốn quen việc đồng áng nhưng có lòng yêu nước, tinh thần tự nguyện và khí phách đáng kính.",
+            "analysis": [
+              "Làm nổi bật xuất thân nông dân và cuộc sống lao động bình dị.",
+              "Sự chuyển biến từ người dân thường thành người chiến đấu vì quê hương.",
+              "Giọng văn vừa bi thương vừa hùng tráng, kết hợp tiếng khóc thương với lời ngợi ca.",
+              "Giá trị hiện thực và tinh thần yêu nước, nhân đạo."
+            ]
+          },
+          {
+            "title": "Cộng đồng và cá thể",
+            "author": "Albert Einstein (An-be Anh-xtanh)",
+            "source": "Trích Thế giới như tôi thấy",
+            "summary": "Văn bản gợi suy nghĩ về quan hệ giữa đời sống cá nhân và cộng đồng. Cá thể phát triển trong các quan hệ xã hội, nhận được điều kiện từ cộng đồng và đồng thời có trách nhiệm đóng góp cho đời sống chung.",
+            "analysis": [
+              "Xác định luận đề và các luận điểm.",
+              "Theo dõi lí lẽ, dẫn chứng và cách triển khai quan hệ cá nhân – xã hội.",
+              "Phân biệt quyền tự do cá nhân với trách nhiệm đối với người khác."
+            ]
+          }
+        ],
+        "language_practice": {
+          "topic": "Cách giải thích nghĩa của từ.",
+          "methods": [
+            {
+              "method": "Nêu khái niệm",
+              "description": "Trình bày nội hàm hoặc lớp nghĩa của từ."
+            },
+            {
+              "method": "Dùng từ đồng nghĩa hoặc trái nghĩa",
+              "description": "Đặt từ trong quan hệ gần nghĩa hoặc đối lập để làm rõ nghĩa."
+            },
+            {
+              "method": "Giải thích các yếu tố cấu tạo",
+              "description": "Phân tích nghĩa của từng yếu tố, nhất là với từ Hán Việt hoặc từ ghép."
+            },
+            {
+              "method": "Đặt từ vào ngữ cảnh",
+              "description": "Dựa vào câu và tình huống sử dụng để xác định nghĩa phù hợp."
+            }
+          ]
+        },
+        "writing": {
+          "task": "Viết văn bản nghị luận về một tác phẩm nghệ thuật.",
+          "outline": {
+            "opening": "Giới thiệu tác phẩm nghệ thuật và vấn đề cần bàn luận.",
+            "body": [
+              "Nêu thông tin khái quát về tác phẩm và bối cảnh tiếp nhận nếu cần.",
+              "Xác định luận đề, các phương diện đánh giá.",
+              "Phân tích nội dung, thông điệp và hình thức nghệ thuật bằng dẫn chứng cụ thể.",
+              "Đánh giá giá trị, tác động và giới hạn (nếu có) một cách có căn cứ."
+            ],
+            "ending": "Khẳng định nhận xét và nêu ý nghĩa của tác phẩm."
+          },
+          "requirements": [
+            "Có luận đề rõ, luận điểm logic.",
+            "Dẫn chứng chính xác, phân tích thay vì kể lại.",
+            "Kết hợp đánh giá nội dung và hình thức.",
+            "Tôn trọng cách hiểu khác biệt nếu có lí lẽ và bằng chứng."
+          ]
+        }
+      },
+      "practice_reading": [
+        {
+          "title": "“Làm việc” cũng là “làm người”!",
+          "note": "Tập trung nhận diện luận đề, luận điểm và cách tác giả lập luận về ý nghĩa của lao động đối với phẩm giá, sự phát triển và trách nhiệm của con người."
+        }
+      ],
+      "qa": [
+        {
+          "q": "Ngất ngưởng trong Bài ca ngất ngưởng được hiểu như thế nào?",
+          "a": "Đó là phong thái tự tin, bản lĩnh và ý thức cá nhân độc đáo của Nguyễn Công Trứ, thể hiện qua tài năng, công danh và cách sống không câu nệ khuôn phép tầm thường."
+        },
+        {
+          "q": "Vẻ đẹp nổi bật của người nghĩa sĩ trong Văn tế nghĩa sĩ Cần Giuộc là gì?",
+          "a": "Họ xuất thân là nông dân bình dị, chăm chỉ lao động nhưng giàu lòng yêu nước, căm thù giặc, dũng cảm đứng lên bảo vệ quê hương và sẵn sàng hi sinh."
+        },
+        {
+          "q": "Giọng điệu của Văn tế nghĩa sĩ Cần Giuộc có đặc điểm gì?",
+          "a": "Giọng điệu kết hợp bi thương và hùng tráng: đau xót trước sự hi sinh nhưng đồng thời ngợi ca khí phách và tinh thần yêu nước."
+        },
+        {
+          "q": "Cá thể và cộng đồng có quan hệ như thế nào?",
+          "a": "Cá thể sống và phát triển trong cộng đồng, được cộng đồng tạo điều kiện; đồng thời mỗi cá nhân có trách nhiệm đóng góp, tôn trọng người khác và hướng tới lợi ích chung."
+        },
+        {
+          "q": "Có những cách giải thích nghĩa của từ nào?",
+          "a": "Có thể nêu khái niệm, dùng từ đồng nghĩa hoặc trái nghĩa, giải thích các yếu tố cấu tạo, hoặc đặt từ trong ngữ cảnh cụ thể."
+        }
+      ]
+    },
+    {
+      "id": "tap2_on_tap_hk2",
+      "volume": 2,
+      "lesson_number": 10,
+      "title": "Ôn tập học kì II",
+      "keywords": [
+        "ôn tập học kì II",
+        "Ngữ văn 11",
+        "tự sự",
+        "trữ tình",
+        "kí",
+        "văn bản thông tin",
+        "nghị luận"
+      ],
+      "learning_goals": [
+        "Hệ thống hóa kiến thức đọc hiểu, tiếng Việt, viết và nói nghe trong Tập 2.",
+        "Vận dụng kiến thức để đọc hiểu văn bản mới và tạo lập văn bản."
+      ],
+      "knowledge": {
+        "reading_review": [
+          {
+            "topic": "Bài 6 – Nguyễn Du",
+            "key_points": [
+              "Tác gia Nguyễn Du và giá trị nhân đạo.",
+              "Phân tích Trao duyên: tình yêu, bi kịch, tâm trạng Kiều.",
+              "Độc Tiểu Thanh kí: niềm thương cảm và khát vọng tri âm.",
+              "Lặp cấu trúc và phép đối."
+            ]
+          },
+          {
+            "topic": "Bài 7 – Kí",
+            "key_points": [
+              "Đặc điểm kí, tùy bút, tản văn, truyện kí.",
+              "Sự kết hợp tự sự – trữ tình.",
+              "Quan hệ hư cấu – phi hư cấu.",
+              "Vai trò của cái tôi, ghi chép và tưởng tượng."
+            ]
+          },
+          {
+            "topic": "Bài 8 – Văn bản thông tin",
+            "key_points": [
+              "Mục đích và cấu trúc văn bản thông tin.",
+              "Các cách tổ chức thông tin: thời gian, nhân quả, quan trọng, so sánh – tương phản.",
+              "Mạch lạc, dữ liệu và độ tin cậy.",
+              "Phương tiện phi ngôn ngữ."
+            ]
+          },
+          {
+            "topic": "Bài 9 – Lựa chọn và hành động",
+            "key_points": [
+              "Bài ca ngất ngưởng: cá tính và bản lĩnh.",
+              "Văn tế nghĩa sĩ Cần Giuộc: hình tượng nghĩa sĩ và tinh thần yêu nước.",
+              "Cộng đồng và cá thể: quan hệ cá nhân – xã hội.",
+              "Các cách giải thích nghĩa của từ."
+            ]
+          }
+        ],
+        "writing_review": [
+          "Thuyết minh về một tác phẩm văn học.",
+          "Thuyết minh về một sự vật hoặc hiện tượng trong đời sống xã hội.",
+          "Thuyết minh về một sự vật hoặc hiện tượng trong tự nhiên.",
+          "Nghị luận về một tác phẩm nghệ thuật."
+        ],
+        "exam_strategy": [
+          "Đọc kĩ yêu cầu và xác định kiểu câu hỏi.",
+          "Với câu nhận biết, trả lời đúng thuật ngữ và chi tiết.",
+          "Với câu phân tích, nêu dẫn chứng rồi giải thích tác dụng.",
+          "Với câu nghị luận, xác định luận đề, lập luận và dẫn chứng.",
+          "Dành thời gian rà soát diễn đạt, chính tả và tính liên kết."
+        ]
+      },
+      "qa": [
+        {
+          "q": "Tập 2 có những mạch kiến thức lớn nào?",
+          "a": "Tập 2 tập trung vào tác gia Nguyễn Du và thơ trung đại; đặc trưng thể kí; cấu trúc văn bản thông tin; lựa chọn, hành động và quan hệ giữa cá thể với cộng đồng; cùng các kĩ năng tiếng Việt, viết và nói nghe."
+        },
+        {
+          "q": "Cần ôn những kiểu bài viết nào trong học kì II?",
+          "a": "Thuyết minh về tác phẩm văn học; thuyết minh về sự vật hoặc hiện tượng trong đời sống xã hội; thuyết minh về sự vật hoặc hiện tượng trong tự nhiên; nghị luận về một tác phẩm nghệ thuật."
+        },
+        {
+          "q": "Khi phân tích biện pháp tu từ cần làm gì?",
+          "a": "Chỉ ra biểu hiện cụ thể, gọi đúng tên biện pháp, phân tích ý nghĩa trong ngữ cảnh và nêu tác dụng đối với nội dung, cảm xúc hoặc nhịp điệu."
+        }
+      ]
+    }
+  ]
+}
